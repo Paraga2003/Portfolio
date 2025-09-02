@@ -32,6 +32,10 @@
   --dl-layout-radius-buttonradius: 24px;
   --dl-layout-space-oneandhalfunits: 24px;
 }
+body{
+  font-family: "Work Sans", sans-serif;
+
+}
  
 .button {
   color: var(--dl-color-theme-neutral-dark);
@@ -541,7 +545,6 @@
  
 .Content {
   font-size: 16px;
-  font-family: Inter;
   font-weight: 400;
   line-height: 1.15;
   text-transform: none;
@@ -628,4 +631,59 @@
   .thq-grid-auto-300 {
     grid-template-columns: 1fr;
   }
+}
+@media(max-width: 767px) {
+  .thq-heading-1 {
+    font-size: 32px;
+  }
+  .thq-heading-2 {
+    font-size: 24px;
+  }
+  .thq-heading-3 {
+    font-size: 20px;
+  }
+  .thq-body-large, 
+  .thq-body-small {
+    font-size: 14px;
+  }
+}
+@media(max-width: 767px) {
+  .thq-button-filled,
+  .thq-button-outline,
+  .thq-button-flat,
+  .thq-input,
+  .thq-select {
+    width: 100%;
+    text-align: center;
+  }
+}
+@media(max-width: 991px) {
+  .thq-grid-6, .thq-grid-5 {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media(max-width: 767px) {
+  .thq-grid-6, .thq-grid-5 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media(max-width: 479px) {
+  .thq-grid-6, .thq-grid-5, .thq-grid-4, .thq-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+@media(max-width: 767px) {
+  .thq-section-padding {
+    padding: var(--dl-layout-space-unit);
+  }
+}
+img, .thq-img-ratio-1-1, 
+.thq-img-ratio-16-9, 
+.thq-img-ratio-4-3, 
+.thq-img-ratio-4-6, 
+.thq-img-round {
+  max-width: 100%;
+  height: auto;
 }
