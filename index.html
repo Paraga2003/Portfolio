@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="english">
+  <head>
+    <title>exported project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 16px;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: none;
+        text-transform: none;
+        letter-spacing: normal;
+        line-height: 1.15;
+        color: var(--dl-color-theme-neutral-dark);
+        background: var(--dl-color-theme-neutral-light);
+
+        fill: var(--dl-color-theme-neutral-dark);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poor+Story:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Preahvihear:wght@400&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./index.css" rel="stylesheet" />
+
+      <div class="portfolio-container">
+        <div class="portfolio-portfolio1">
+          <img
+            src="./images/Background.png"
+            class="portfolio-background"
+          />
+          <img
+            src="./images/Gradient.png"
+            alt="Gradient2112"
+            class="portfolio-gradient1"
+          />
+          <img
+            src="./images/Gradient.png"
+            alt="Gradient168"
+            class="portfolio-gradient2"
+          />
+          <img
+            src="./images/Gradient.png"
+            alt="Gradient1642"
+            class="portfolio-gradient3"
+          />
+          <img
+            src="./images/Gradient.png"
+            alt="Gradient169"
+            class="portfolio-gradient4"
+          />
+          <div class="portfolio-portfolio2">
+            <img
+              src="./images/Screenshot 2022-09-30 at 10.49 1-1.png"
+              alt="Screenshot20220930at104931613"
+              class="portfolio-screenshot20220930at104931"
+            />
+            <img
+              src="./images/Screenshot 2022-09-30 at 10.49 3-1.png"
+              alt="Screenshot20220920at114421616"
+              class="portfolio-screenshot20220920at114421"
+            />
+          </div>
+          <div class="portfolio-portfolio3">
+            <img
+              src="./images/Screenshot 2022-09-30 at 10.49 3-1.png"
+              alt="Screenshot20220930at104931619"
+              class="portfolio-screenshot20220930at104932"
+            />
+            <img
+              src="./images/ResumeBuilder.png"
+              alt="Screenshot20220920at114411620"
+              class="portfolio-screenshot20220920at114411"
+            />
+          </div>
+          <span class="portfolio-text100">
+            Developed web.hr landing page which is utilized in 25,000+
+            companies.
+          </span>
+          <span class="portfolio-text101">I'm a Software Engineer.</span>
+          <span class="portfolio-text102">I'm a Software Engineer.</span>
+          <span class="portfolio-text103">
+            <span>LinkedIn</span>
+            <br />
+            <span>&gt;&gt;</span>
+            <br />
+            <span>Behance</span>
+            <br />
+            <span>&gt;&gt;</span>
+            <br />
+            <span>Dribbble</span>
+            <br />
+            <span>&gt;&gt;</span>
+            <br />
+            <span>Instagram</span>
+            <br />
+            <span>&gt;&gt;</span>
+            <br />
+            <span>logo</span>
+          </span>
+          <div class="portfolio-web-hr-logovectorized"></div>
+          <img
+            src="./images/Header.png"
+            alt="Header1626"
+            class="portfolio-header"
+          />
+          <div class="portfolio-frame1">
+            <span class="portfolio-text121">About</span>
+            <span class="portfolio-text122">Skills</span>
+            <span class="portfolio-text123">Achievements</span>
+            <span class="portfolio-text124">Certifications</span>
+          </div>
+          <div class="portfolio-frame8">
+            <span class="portfolio-text125">About</span>
+            <span class="portfolio-text126">Skills</span>
+            <span class="portfolio-text127">Achievements</span>
+            <span class="portfolio-text128">Certifications</span>
+          </div>
+          <div class="portfolio-frame71">
+            <span class="portfolio-text129">About</span>
+            <span class="portfolio-text130">Skills</span>
+            <span class="portfolio-text131">Achievements</span>
+            <span class="portfolio-text132">Certifications</span>
+          </div>
+          <span class="portfolio-text133">
+            I'm a Software Development Engineer and UI/UX designer.
+          </span>
+          <span class="portfolio-text134">
+            <span>
+              A self-taught Software development Engineer and UI/UX designer.
+            </span>
+            <br />
+            <span>
+              I make meaningful and delightful digital products that create an
+              equilibrium
+            </span>
+            <br />
+            <span>between user needs and business goals.</span>
+          </span>
+          <div class="portfolio-maskgroup">
+            <div class="portfolio-portfolio4">
+              <img
+                src="./images/like2earn.png"
+                alt="Screenshot20220930at104932116"
+                class="portfolio-screenshot20220930at104933"
+              />
+              <img
+                src="./images/ResumeBuilder.png"
+                alt="Screenshot20220920at114422117"
+                class="portfolio-screenshot20220920at114422"
+              />
+            </div>
+            <!-- <img
+              src="public/screenshot20220920at114412113-i3jk-400h.png"
+              alt="Screenshot20220920at114412113"
+              class="portfolio-screenshot20220920at114412"
+            /> -->
+          </div>
+          <div class="portfolio-card1">
+            <img
+              src="./images/Rectangle 1.png"
+              alt="Rectangle3213"
+              class="portfolio-rectangle31"
+            />
+            <img
+              src="./images/Rectangle 1.png"
+              alt="Rectangle1214"
+              class="portfolio-rectangle11"
+            />
+            <span class="portfolio-text140">
+              Currently working on this project in which user create a post and
+              upload it on his profile and engage by scrolling others and get
+              paid based on the number of likes the get on their current post.
+            </span>
+          </div>
+          <div class="portfolio-portfolio-text1">
+            <span class="portfolio-text141">LikeToEarn</span>
+            <span class="portfolio-text142">Featured Project</span>
+            <div class="portfolio-iconparksolidclick1">
+              <div class="portfolio-svg-i-da1">
+                <div class="portfolio-group1">
+                  <img
+                    src="public/vector1618-tigd.svg"
+                    alt="Vector1618"
+                    class="portfolio-vector10"
+                  />
+                  
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-iconparksolidclick2">
+              <div class="portfolio-svg-i-da2">
+                <div class="portfolio-group2">
+                  <img
+                    src="public/vector1619-icmc.svg"
+                    alt="Vector1619"
+                    class="portfolio-vector13"
+                  />
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-portfolio-text2">
+            <div class="portfolio-card2">
+              <img
+                src="./images/Rectangle 1.png"
+                alt="Rectangle32120"
+                class="portfolio-rectangle32"
+              />
+              <img
+                src="./images/Rectangle 1.png"
+                alt="Rectangle12121"
+                class="portfolio-rectangle14"
+              />
+            </div>
+            <span class="portfolio-text143">
+              <span>
+                &nbsp;Developed a dynamic Resume Builder application that
+                enables users to create, customize,and download professional
+                resumes with ease. The project focuses on a user-friendly
+                interface, customizable
+              </span>
+              <br />
+              <span>
+                templates, and efficient P D F generation.This is my minor
+                project of second year;
+              </span>
+            </span>
+            <span class="portfolio-text147">Resume Builder</span>
+            <span class="portfolio-text148">Featured Project</span>
+            <div class="portfolio-iconparksolidclick3">
+              <div class="portfolio-svg-i-da3">
+                <div class="portfolio-group3">
+                  <img
+                    src="public/vector1620-wyc.svg"
+                    alt="Vector1620"
+                    class="portfolio-vector16"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-skills">
+            <div class="portfolio-group1910">
+              <div class="portfolio-group1909">
+                <span class="portfolio-text149">I have following skills</span>
+                // I want to add a list of skills here with icons on card format
+                <div class="skills-cards" style="padding: 50px;">
+                  <div class="skill-card">
+                    <img src="./images/html_icon.png" alt="HTML Icon" class="skill-icon" />
+                    <span>HTML</span>
+                  </div>
+                  <div class="skill-card">
+                    <img src="./images/css_icon.png" alt="CSS Icon" class="skill-icon" />
+                    <span>CSS</span>
+                  </div>
+                  <div class="skill-card">
+                    <img src="./images/js_icon.png" alt="JavaScript Icon" class="skill-icon" />
+                    <span>JavaScript</span>
+                  </div>
+                  <!-- Add more skill cards as needed -->
+                </div>
+              </div>
+              </div>
+              </div>
+              
+
+          <div class="portfolio-frame2">
+            <span class="portfolio-text150">Work Experience</span>
+            <div class="portfolio-frame3">
+              <span class="portfolio-text151">
+                Front End Web Development Internship
+              </span>
+              <span class="portfolio-text152">By IBM</span>
+              <span class="portfolio-text153">Role: Front End Developer</span>
+              <span class="portfolio-text154">
+                I have created various websites using HTML ,CSS and JavaScript
+                in this internship
+              </span>
+            </div>
+          </div>
+          
+          <img
+            src="./images/Gradient.png"
+            alt="Gradient1422"
+            class="portfolio-gradient5"
+          />
+          <div class="portfolio-frame4">
+            <span class="portfolio-text155">
+              ACHIEVEMENTS &amp; EXTRA CURRICULAR
+            </span>
+            <span class="portfolio-text156">
+              <span>
+                🌟 GATE 2025 Qualified with two Subject Areas CSIT and DSAI.
+              </span>
+              <br />
+              <br />
+              <span>🌟 300+ Questions of DSA on leetcode.</span>
+              <br />
+              <br />
+              <span>🌟 Branch Topper with overall CGPA of 8.68.</span>
+              <br />
+              <br />
+              <span>
+                🌟 Persuing B.Tech degree with honours in cyber security.
+              </span>
+              <br />
+              <br />
+              <span>🌟 Silver Medalist in inter school athelatics.</span>
+            </span>
+          </div>
+          <img
+            src="./images/Gradient.png"
+            alt="Gradient1423"
+            class="portfolio-gradient6"
+          />
+          <div class="portfolio-frame5">
+            <span class="portfolio-text170">CERTIFICATIONS</span>
+            <span class="portfolio-text171">
+              <span>🌟 Machine Learning Bootcamp Certificate by IBM</span>
+              <br />
+              <br />
+              <span>🌟 Javascript Certificate by knowledgeGate</span>
+              <br />
+              <br />
+              <span>
+                🌟 Certificate of Internship in Aritificial Intelligence by Codec
+                Technology
+              </span>
+              <br />
+              <br />
+              <span>
+                🌟 Workshop Certificates on Cyber Security by Def-Con Delhi
+              </span>
+            </span>
+          </div>
+          <div class="portfolio-frame6">
+            <span class="portfolio-text182">Contact</span>
+            <div class="portfolio-frame72">
+              <div class="portfolio-social-icons1">
+                <img
+                  src="./images/Path 2520.png"
+                  alt="Vector1630"
+                  class="portfolio-vector42"
+                />
+              </div>
+              <img
+                src="./images/Symbol.svg.png"
+                alt="Symbolsvg1424"
+                class="portfolio-symbolsvg1"
+              />
+              <img
+                src="./images/Social Icons.png"
+                alt="Symbolsvg1425"
+                class="portfolio-symbolsvg2"
+              />
+            </div>
+            <span class="portfolio-text183">
+              <span>
+                I am Currently looking to join a cross-functional team to
+                develop on real world projects or have projects in their mind.
+              </span>
+              <br />
+              <span>Let’s Connect!!</span>
+            </span>
+            <span class="portfolio-text187">
+              <span>paraga250@gmail.com</span>
+              <br />
+              <span>+91 7217522106</span>
+            </span>
+          </div>
+          <div class="portfolio-frame73">
+            <div class="portfolio-social-icons2">
+              <img
+                src="./images/Social Icons.png"
+                alt="Vector1428"
+                class="portfolio-vector43"
+              />
+            </div>
+            <img
+              src="./images/Symbol.svg.png"
+              alt="Symbolsvg1428"
+              class="portfolio-symbolsvg3"
+            />
+            <img
+              src="./images/Path 2520.png"
+              alt="Symbolsvg1429"
+              class="portfolio-symbolsvg4"
+            />
+          </div>
+          <div class="portfolio-frame9">
+            <img
+              src="./images/Gradient.png"
+              alt="Gradient1610"
+              class="portfolio-gradient7"
+            />
+            <span class="portfolio-text191">
+              <span class="portfolio-text192">Judges a book</span>
+              <br />
+              <span class="portfolio-text194">by its</span>
+              <span class="portfolio-text195">cover</span>
+              <span>...</span>
+            </span>
+            <span class="portfolio-text197">
+              A software developer and UI/UX designer who
+            </span>
+            <span class="portfolio-text198">
+              Because if the cover does not impress you what else can?
+            </span>
+            <span class="portfolio-text199">Hello! I Am PARAG AGRAWAL</span>
+            <div class="portfolio-arrow">
+              <img
+                src="./images/Arrow.png"
+                alt="Vector1638"
+                class="portfolio-vector44"
+              />
+            </div>
+            <img
+              src="./images/Ellipse 5.png"
+              alt="Ellipse51639"
+              class="portfolio-ellipse5"
+            />
+            <div class="portfolio-designation">
+              <span class="portfolio-text200">
+                Currently, I'm a Final Year Student of Galgotias College
+                Engineering and Technology,
+              </span>
+            </div>
+            <div class="portfolio-me">
+              <img
+                src="./images/Ellipse 3.png"
+                alt="Ellipse31630"
+                class="portfolio-ellipse3"
+              />
+              <img
+                src="./images/Me.png"
+                alt="image11630"
+                class="portfolio-image1"
+              />
+            </div>
+            <img
+              src="./images/Arrow.png"
+              alt="image21043"
+              class="portfolio-image2"
+            />
+          </div>
+          <span class="portfolio-text201">SKILLS</span>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
